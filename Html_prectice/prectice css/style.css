@@ -1,0 +1,22 @@
+*{
+    margin:0;
+    padding:0;
+}
+html{
+    height:80%
+}
+body{
+    height:inherit;
+}
+
+.parent{
+    background-color: aquamarine;
+    
+    margin:10px auto;
+    padding:2%;
+    width:94%;
+    max-width: 1000px;
+    height:inherit;
+     
+       
+}

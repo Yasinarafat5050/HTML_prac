@@ -1,0 +1,34 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+
+#container{
+    background:green;
+    width:400px;
+    height:500px;
+    display:flex;
+    gap:5px;
+    
+    
+
+}
+.child01,.child02,.child03{
+    width:100%;
+    height: 30px;
+    background: pink;
+
+}
+/* .child02{
+    width:100px;
+    height: 100px;
+    background: #0984e3;
+}
+.child03{
+    width:100px;
+    height: 100px;
+    background:#00cec9; 
+}
+    */
